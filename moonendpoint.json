@@ -1,12 +1,12 @@
 {
   "name": "Moon",
   "updated": true,
-  "version": "1.0.6",
+  "version": "1.0.7",
   "versionhash": "version-2c6fd5e09aaf4cfa",
-  "updateDate": "11/17/2026 at 6:10 PM UTC",
+  "updateDate": "11/30/2026 at 5:11 PM UTC",
   "Windows": {
     "exe": "https://work.ink/2NQ3/moonexecutor"
   },
   "discord_invite": "https://discord.gg/jeapJvFtcn",
-  "Changelog": "1.0.6\n• [+] Remade the Roblox Manager UI (credits to @l_devs3).\n• [+] Added auto update back.\n• [+] Made the editor buttons customizable.\n• [~] Fixed Download Roblox (RDD) not working.\n• [~] Updated news and changelogs in-app.\n• [+] And way more!"
+  "Changelog": "1.0.7\n• [+] Added the Explorer: scripts, folders & drag and drop.\n• [+] Added Auto Execute: filter per game & on/off.\n• [+] Added Find & Replace in the editor.\n• [+] Added Music: detect what's playing.\n• [+] Added a launch screen.\n• [+] Added animations across the app.\n• [~] Remade the Version Manager & Script Hub, navigation & Settings.\n• [~] Moved to C# + WebView2: faster & smaller.\n• [~] Cleaner editor buttons.\n• [~] Discord RPC now updates every 5 seconds instead of 1 minute.\n• [-] Removed the Home page.\n• [+] And way more!"
 }
