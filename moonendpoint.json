@@ -5,7 +5,7 @@
   "versionhash": "version-2c6fd5e09aaf4cfa",
   "updateDate": "11/30/2026 at 6:47 PM UTC",
   "Windows": {
-    "exe": "https://work.ink/2NQ3/moonexecutor"
+    "exe": "https://lootdest.org/s?zKN3Q71P"
   },
   "discord_invite": "https://discord.gg/projectmoon",
   "Changelog": "1.2.0\n• • [+] New code editor: folding, multiple cursors (Alt+click), regex Find & Replace, bracket matching, and huge scripts run smooth. • [+] Updated to latest roblox version thanks to @.ryxzve • [+] Syntax errors get a red underline as you type, and Moon warns you before executing a broken script. • [+] Added Test mode: run scripts without Roblox (switch between Roblox & Test next to Execute). • [+] Added a Console under the editor: Roblox, Testing & Moon tabs, with timestamps. • [+] Drag a tab out of the window to open it in its own window. • [+] Added a Ctrl+Tab quick switcher with a preview. • [+] Added Window size settings: presets, custom size, Fullscreen (F11) & UI that scales with the window. • [+] Added live announcements. • [+] Added a Beta update channel in Settings. • [+] Added an anonymous crash reporter, which you can turn off. • [+] Added a quick tour on first launch. • [~] Shift+Alt+F formats your script & Ctrl+scroll zooms the code. • [+] And way more!"
